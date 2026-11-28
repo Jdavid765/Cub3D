@@ -6,7 +6,7 @@
 /*   By: canoduran <canoduran@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/07 12:30:00 by pucci17pink       #+#    #+#             */
-/*   Updated: 2026/09/20 20:56:19 by canoduran        ###   ########.fr       */
+/*   Updated: 2026/11/28 20:00:36 by canoduran        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -74,4 +74,5 @@ void	free_mlx(t_game *game)
 		mlx_destroy_window(game->mlx.mlx_ptr, game->mlx.win_ptr);
 	if (game->mlx.mlx_ptr)
 		mlx_destroy_display(game->mlx.mlx_ptr);
+	free(game->mlx.mlx_ptr);
 }
